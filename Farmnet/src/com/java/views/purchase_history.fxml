@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.java.controllers.PurchaseHistoryController"
+            style="-fx-background-color: #F9FBE7; -fx-padding: 20;">
+
+    <top>
+        <Label text="🧾 Purchase History"
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #33691E;"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <TableView fx:id="historyTable" prefHeight="400" style="-fx-background-radius: 8;">
+            <columns>
+                <TableColumn fx:id="productColumn" text="Product Name" prefWidth="200" />
+                <TableColumn fx:id="quantityColumn" text="Quantity (kg)" prefWidth="100" />
+                <TableColumn fx:id="totalPriceColumn" text="Total Price (₹)" prefWidth="120" />
+                <TableColumn fx:id="dateColumn" text="Date" prefWidth="180" />
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <Button text="Close"
+                onAction="#handleClose"
+                style="-fx-background-color: #E53935; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 20 8 20; -fx-background-radius: 10;"
+                BorderPane.alignment="CENTER" />
+    </bottom>
+</BorderPane>

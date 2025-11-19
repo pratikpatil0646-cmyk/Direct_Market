@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml" 
+      fx:controller="com.java.controllers.RegisterController"
+      prefWidth="400" prefHeight="350">
+    <Label text="🧾 User Registration" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    <TextField fx:id="usernameField" promptText="Enter Username"/>
+    <PasswordField fx:id="passwordField" promptText="Enter Password"/>
+    <Button text="Register" onAction="#handleRegister"/>
+    <Hyperlink text="Already have an account? Login" onAction="#openLoginPage"/>
+    <Label fx:id="messageLabel" textFill="green"/>
+</VBox>
